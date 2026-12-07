@@ -1,11 +1,10 @@
 ### 안녕하세요, 이유석입니다 👋
 
-AI 모델을 사람들이 실제로 쓰는 프로그램으로 만들고, 그 뒤에서 도는 데이터 파이프라인을 만듭니다.
+AI 개발, 에이전트 개발, 데이터 엔지니어링에 관심이 있습니다.
 
 - 🖌️ 만화 번역 앱 **[FastManga](https://github.com/yusuklee/FastManga)** 를 만들어 설치 파일로 배포하고 있습니다. 글자 탐지 · 읽기 · 번역 · 지우기 · 식자를 버튼 한 번에, 내 PC 의 GPU 에서 처리합니다.
 - ⚡ 클릭 로그 276만 건을 1분 단위로 집계하는 **[실시간 파이프라인](https://github.com/yusuklee/ecommerce-clickstream-pipeline)** 을 만들었습니다. 초당 2만 건까지 처리했고, Spark 와 DB 를 강제로 멈춘 실험에서 유실 · 중복이 0건이었습니다.
 - 📰 가짜뉴스와 추천 시스템을 다뤘습니다. 판정 근거를 보여 주는 뉴스 추천 데모 **[Crystal](https://github.com/yusuklee/Crystal)**, 추천 모델 4종을 비교하는 **[lifenology-lab](https://github.com/yusuklee/lifenology-lab)**, 논문 모델을 PyTorch 로 옮긴 **[REC4MIT](https://github.com/yusuklee/REC4MIT)**.
-- 🌱 관심 분야는 AI 엔지니어링, AI 애플리케이션 개발, 게임 데이터 엔지니어링입니다.
 
 ### 프로젝트
 
