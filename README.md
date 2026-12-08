@@ -45,7 +45,7 @@ AI 앱 · 웹 · 에이전트 개발, 데이터 엔지니어링에 관심이 있
 - **[de-bootcamp](https://github.com/yusuklee/de-bootcamp)** — 데이터 엔지니어링 부트캠프 실습: Airflow · Spark · Kafka · Kubernetes · AWS(S3, Redshift, Athena, Glue)
 - **[Hanyang-Assingment-projects](https://github.com/yusuklee/Hanyang-Assingment-projects)** — 한양대학교 수업 과제: 멀티스레드 채팅 서버, 디스크 기반 B+ 트리, 인터프리터, 자료구조
 
-### 쓰는 것
+### 기술 스택
 
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
